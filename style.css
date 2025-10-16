@@ -1,0 +1,71 @@
+        /* Estilos e fontes personalizadas */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #ecebe2; /* Cor de fundo principal da nova paleta */
+        }
+        
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .logo-font {
+            font-family: 'Great Vibes', cursive;
+        }
+
+        /* Efeito de transição suave para o header */
+        header {
+            transition: all 0.4s ease-in-out;
+        }
+
+        /* Efeito no Logo */
+        header a.logo-font {
+            transition: transform 0.3s ease-out, color 0.3s ease-out;
+        }
+        header a.logo-font:hover {
+            transform: scale(1.03);
+            color: #b2ad8a; /* Cor de destaque da nova paleta */
+        }
+
+        /* Classe para o header quando a página é rolada */
+        .header-scrolled {
+            background-color: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+        }
+
+        /* Efeito de zoom e brilho nas imagens da galeria */
+        .gallery-item {
+            overflow: hidden; /* Garante que o brilho não vaze */
+        }
+        .gallery-item img {
+            transition: transform 0.4s ease-out;
+        }
+        .gallery-item:hover img {
+            transform: scale(1.05);
+            filter: brightness(1.03);
+        }
+        
+        /* Efeito de underline e elevação animado para links de navegação */
+        .nav-link {
+            position: relative;
+            transition: transform 0.25s ease-out;
+        }
+        .nav-link:hover {
+            transform: translateY(-2px);
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            transform: scaleX(0);
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background-color: #b2ad8a; /* Cor de destaque da nova paleta */
+            transform-origin: bottom right;
+            transition: transform 0.25s ease-out;
+        }
+        .nav-link:hover::after {
+            transform: scaleX(1);
+            transform-origin: bottom left;
+        }

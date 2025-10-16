@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emily Lopes | Fotografia Profissional</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter, Playfair Display & Great Vibes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    
+    <!-- Animate On Scroll (AOS) Library CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body class="text-stone-800">
+
+    <!-- =========== HEADER / NAVEGAÇÃO =========== -->
+    <header id="main-header" class="fixed top-0 left-0 right-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Logo ou Nome -->
+            <a href="#inicio" class="logo-font text-4xl text-stone-800">Emily Lopes</a>
+
+            <!-- Navegação para Desktop -->
+            <nav class="hidden md:flex items-center space-x-8">
+                <a href="#sobre" class="nav-link text-stone-600 hover:text-stone-900 transition">Sobre</a>
+                <a href="#portfolio" class="nav-link text-stone-600 hover:text-stone-900 transition">Portfólio</a>
+                <a href="#contato" class="bg-[#b2ad8a] text-white py-2 px-5 rounded-lg hover:bg-[#a6a17e] transition shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">Contato</a>
+            </nav>
+
+            <!-- Botão do Menu Mobile -->
+            <button id="mobile-menu-button" class="md:hidden p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-[#b2ad8a]">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+        
+        <!-- Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+            <a href="#sobre" class="block py-3 px-6 text-stone-600 hover:bg-stone-50">Sobre</a>
+            <a href="#portfolio" class="block py-3 px-6 text-stone-600 hover:bg-stone-50">Portfólio</a>
+            <a href="#servicos" class="block py-3 px-6 text-stone-600 hover:bg-stone-50">Serviços</a>
+            <a href="#contato" class="block py-3 px-6 text-stone-600 hover:bg-stone-50">Contato</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- =========== SEÇÃO INICIAL (HERO) =========== -->
+        <section id="inicio" class="min-h-screen pt-20 md:pt-0 flex flex-col md:flex-row">
+            <!-- Metade da Imagem -->
+            <div class="md:w-1/2 w-full h-64 md:h-screen bg-cover bg-center" style="background-image: url('https://i.ibb.co/fPVzWnk/312988634-5004994656267720-2911632521434790177-n.jpg');">
+            </div>
+            <!-- Metade do Texto -->
+            <div class="md:w-1/2 w-full flex items-center justify-center p-8 md:p-12 bg-white">
+                <div class="text-center md:text-left max-w-md" data-aos="fade-left" data-aos-duration="1000">
+                    <h1 class="text-4xl md:text-6xl font-extrabold text-stone-800 leading-tight mb-4">Eternizando Momentos, Contando Histórias</h1>
+                    <p class="text-lg text-stone-600 mb-8">Fotografia com um olhar único e sensível.</p>
+                    <a href="#portfolio" class="inline-block bg-[#b2ad8a] text-white font-bold py-3 px-8 rounded-lg text-lg hover:bg-[#a6a17e] transition transform hover:scale-105 shadow-lg">Veja meu trabalho</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========== SEÇÃO SOBRE =========== -->
+        <section id="sobre" class="py-20 md:py-32 overflow-hidden">
+            <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+                <div class="w-full h-96 md:h-auto md:aspect-square rounded-lg overflow-hidden shadow-2xl" data-aos="fade-right" data-aos-duration="1000">
+                    <img src="https://i.ibb.co/bZdRktV/463186579-466556616429184-5445529273782982582-n.jpg" alt="Retrato do fotógrafo" class="w-full h-full object-cover">
+                </div>
+                <div class="text-center md:text-left" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                    <h2 class="text-4xl md:text-5xl font-bold mb-6">Olá, eu sou Emily</h2>
+                    <p class="text-stone-600 leading-relaxed mb-4">Desde que me lembro, a fotografia é a minha forma de ver e sentir o mundo. Para mim, uma câmera não é apenas uma ferramenta, mas uma extensão do coração. É a paixão por encontrar a beleza nos detalhes, a emoção em um olhar fugaz e a história silenciosa que cada cena guarda</p>
+                    <p class="text-stone-600 leading-relaxed">Acredito firmemente no poder transformador de uma imagem. A fotografia tem a força de congelar o tempo, eternizar sentimentos e nos reconectar com quem amamos. Meu objetivo é usar essa magia para contar a sua história, criando memórias que não apenas resistem ao tempo, mas que também inspiram e mudam a forma como vemos a nós mesmos e ao mundo.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========== SEÇÃO PORTFÓLIO =========== -->
+        <section id="portfolio" class="py-20 md:py-32 bg-white overflow-hidden">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12" data-aos="fade-up" data-aos-duration="1000">
+                    <h2 class="text-4xl md:text-5xl font-bold mb-4">Meu Portfólio</h2>
+                    <p class="text-stone-600 max-w-2xl mx-auto">Uma seleção dos meus trabalhos favoritos que mostram meu estilo e dedicação.</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <div class="gallery-item rounded-lg shadow-lg" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100"><img src="https://i.ibb.co/BHbDr2nR/449465804-1174487707098232-6104649183977100701-n.jpg" alt="Descrição da imagem 1" class="w-full h-full object-cover"></div>
+                    <div class="gallery-item rounded-lg shadow-lg" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200"><img src="https://i.ibb.co/WWDshZHS/449601577-1680968159338153-5011172508396936229-n.jpg" alt="Descrição da imagem 2" class="w-full h-full object-cover"></div>
+                    <div class="gallery-item rounded-lg shadow-lg" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300"><img src="https://i.ibb.co/FbrnF8wW/449430481-470750502268329-6740743740949704994-n.jpg" alt="Descrição da imagem 3" class="w-full h-full object-cover"></div>
+                    <div class="gallery-item rounded-lg shadow-lg" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100"><img src="https://i.ibb.co/jkx6wb8D/449460458-8091263834265460-6179494792498589978-n.jpg" alt="Descrição da imagem 4" class="w-full h-full object-cover"></div>
+                    <div class="gallery-item rounded-lg shadow-lg" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200"><img src="https://i.ibb.co/23zpnB65/446115342-25653322487615775-119440603793763474-n.jpg" alt="Descrição da imagem 5" class="w-full h-full object-cover"></div>
+                    <div class="gallery-item rounded-lg shadow-lg" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300"><img src="https://i.ibb.co/rWH0pYZ/433223340-954296009480763-9036407507277703352-n.jpg" alt="Descrição da imagem 6" class="w-full h-full object-cover"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========== SEÇÃO CONTATO =========== -->
+        <section id="contato" class="py-20 md:py-32 bg-[#4a483e] text-[#ecebe2]">
+            <div class="container mx-auto px-6 text-center" data-aos="fade-up" data-aos-duration="1000">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Vamos criar algo incrível juntos?</h2>
+                <p class="max-w-xl mx-auto mb-8 text-[#d9d6c4]">Adoraria ouvir sobre seu projeto. Envie uma mensagem e vamos conversar!</p>
+                <a href="https://wa.me/5511999999999" target="_blank" class="inline-flex items-center gap-3 bg-green-500 text-white font-bold py-3 px-8 rounded-lg text-lg hover:bg-green-600 transition transform hover:scale-105 shadow-lg">
+                    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.61 15.35 3.48 16.82L2.1 21.9L7.29 20.52C8.71 21.32 10.33 21.81 12.04 21.81H12.05C17.5 21.81 21.95 17.36 21.95 11.9C21.95 9.25 20.9 6.78 19.05 4.93C17.2 3.08 14.73 2 12.04 2ZM12.05 20.04H12.04C10.56 20.04 9.11 19.59 7.89 18.79L7.53 18.57L4.41 19.34L5.2 16.31L4.96 15.94C4.08 14.63 3.6 13.11 3.6 11.91C3.6 7.33 7.41 3.51 12.04 3.51C14.28 3.51 16.31 4.36 17.85 5.9C19.39 7.44 20.24 9.47 20.24 11.9C20.24 16.48 16.59 20.04 12.05 20.04ZM17.48 14.45C17.21 14.31 15.96 13.68 15.71 13.58C15.47 13.49 15.29 13.44 15.12 13.71C14.94 13.98 14.42 14.6 14.26 14.78C14.1 14.96 13.94 14.98 13.67 14.84C13.4 14.7 12.42 14.38 11.23 13.43C10.27 12.68 9.63 11.76 9.43 11.49C9.24 11.22 9.38 11.08 9.51 10.95C9.63 10.82 9.77 10.63 9.91 10.45C10.05 10.27 10.1 10.13 10.22 9.91C10.33 9.69 10.28 9.5 10.21 9.37C10.13 9.23 9.64 8.04 9.44 7.55C9.25 7.06 9.06 7.12 8.9 7.12H8.74C8.56 7.12 8.32 7.17 8.1 7.44C7.87 7.71 7.36 8.23 7.36 9.4C7.36 10.58 8.12 11.69 8.26 11.87C8.41 12.05 9.73 14.18 11.78 15.06C13.83 15.94 14.56 15.65 15.07 15.59C15.58 15.53 16.63 14.92 16.85 14.25C17.07 13.58 17.07 13.01 17.01 12.87C16.94 12.74 16.76 12.65 16.49 12.51C16.22 12.37 17.75 14.59 17.48 14.45Z"/></svg>
+                    <span>Chamar no WhatsApp</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- =========== FOOTER =========== -->
+    <footer class="bg-[#38362e] text-[#ecebe2] py-10">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex justify-center space-x-6 mb-6">
+                <!-- Ícone do WhatsApp -->
+                <a href="https://wa.me/5511999999999" target="_blank" class="hover:opacity-75 transition">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.61 15.35 3.48 16.82L2.1 21.9L7.29 20.52C8.71 21.32 10.33 21.81 12.04 21.81H12.05C17.5 21.81 21.95 17.36 21.95 11.9C21.95 9.25 20.9 6.78 19.05 4.93C17.2 3.08 14.73 2 12.04 2ZM12.05 20.04H12.04C10.56 20.04 9.11 19.59 7.89 18.79L7.53 18.57L4.41 19.34L5.2 16.31L4.96 15.94C4.08 14.63 3.6 13.11 3.6 11.91C3.6 7.33 7.41 3.51 12.04 3.51C14.28 3.51 16.31 4.36 17.85 5.9C19.39 7.44 20.24 9.47 20.24 11.9C20.24 16.48 16.59 20.04 12.05 20.04ZM17.48 14.45C17.21 14.31 15.96 13.68 15.71 13.58C15.47 13.49 15.29 13.44 15.12 13.71C14.94 13.98 14.42 14.6 14.26 14.78C14.1 14.96 13.94 14.98 13.67 14.84C13.4 14.7 12.42 14.38 11.23 13.43C10.27 12.68 9.63 11.76 9.43 11.49C9.24 11.22 9.38 11.08 9.51 10.95C9.63 10.82 9.77 10.63 9.91 10.45C10.05 10.27 10.1 10.13 10.22 9.91C10.33 9.69 10.28 9.5 10.21 9.37C10.13 9.23 9.64 8.04 9.44 7.55C9.25 7.06 9.06 7.12 8.9 7.12H8.74C8.56 7.12 8.32 7.17 8.1 7.44C7.87 7.71 7.36 8.23 7.36 9.4C7.36 10.58 8.12 11.69 8.26 11.87C8.41 12.05 9.73 14.18 11.78 15.06C13.83 15.94 14.56 15.65 15.07 15.59C15.58 15.53 16.63 14.92 16.85 14.25C17.07 13.58 17.07 13.01 17.01 12.87C16.94 12.74 16.76 12.65 16.49 12.51C16.22 12.37 17.75 14.59 17.48 14.45Z"/></svg>
+                </a>
+                <!-- Ícone do Instagram -->
+                <a href="https://www.instagram.com/emilylopes_q?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="hover:opacity-75 transition">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.85s-.011 3.585-.069 4.85c-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07s-3.585-.012-4.85-.07c-3.252-.148-4.771-1.691-4.919-4.919-.058-1.265-.07-1.645-.07-4.85s.011-3.585.07-4.85c.148-3.225 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.85-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948s.014 3.667.072 4.947c.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072s3.667-.014 4.947-.072c4.358-.2 6.78-2.618 6.98-6.98.059-1.281.073-1.689.073-4.948s-.014-3.667-.072-4.947c-.2-4.358-2.618-6.78-6.98-6.98C15.667.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.88 1.44 1.44 0 000-2.88z" /></svg>
+                </a>
+            </div>
+            <p class="text-sm text-[#c6c2a7]">&copy;2025, Feito por Caique Alonso. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Animate On Scroll (AOS) Library JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js.js"></script>
+</body>
+</html>
+
